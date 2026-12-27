@@ -74,6 +74,18 @@ activities = {
         "schedule": "Tuesdays, 3:30 PM - 5:00 PM",
         "max_participants": 18,
         "participants": ["evelyn@mergington.edu", "henry@mergington.edu"]
+    },
+    "Music Club": {
+        "description": "Learn instruments, practice together, and perform for the school",
+        "schedule": "Mondays, 3:30 PM - 5:00 PM",
+        "max_participants": 20,
+        "participants": ["zoe@mergington.edu", "leo@mergington.edu"]
+    },
+    "Robotics Club": {
+        "description": "Design, build, and program robots for competitions",
+        "schedule": "Thursdays, 3:30 PM - 5:30 PM",
+        "max_participants": 16,
+        "participants": ["lily@mergington.edu", "kai@mergington.edu"]
     }
 }
 
